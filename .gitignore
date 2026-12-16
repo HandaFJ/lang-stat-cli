@@ -1,0 +1,19 @@
+# Bundler / Ruby
+/vendor/bundle/
+.bundle/
+
+# Gem化する場合のビルド成果物
+*.gem
+pkg/
+
+
+# エディタ・IDEの一時ファイル
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
